@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Insurance Providers</title>
-    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <link rel="stylesheet" href="css/styles.css?v=16" />
   </head>
   <body>
     <header class="site-header">
@@ -19,6 +19,7 @@
             <a href="staff.html">Staff</a>
             <a href="physicians.html">Physicians</a>
             <a href="facility.html">Facility</a>
+            <a href="technology.html">Technology</a>
             <a href="insurance-providers.html">Insurance Providers</a>
           </div>
         </div>
@@ -36,33 +37,133 @@
         <a class="nav-link" href="contact.html">Contact</a>
       </nav>
     </header>
-    <main class="page">
+    <main class="page insurance-layout">
       <h1>Insurance Providers</h1>
       <h2>
         We accept the following insurance providers. If your provider is not
         shown here, we can still work with you to verify if you’re eligible via
         out of network benefits.
       </h2>
-      <ul>
-        <li>AETNA</li>
-        <li>AVMED</li>
-        <li>CAREPLUS</li>
-        <li>CIGNA</li>
-        <li>COVENTRY</li>
-        <li>HEALTHSUN</li>
-        <li>HUMANA</li>
-        <li>MEDICA</li>
-        <li>MEDICARE</li>
-        <li>MOLINA</li>
-        <li>NEIGHBORHOOD</li>
-        <li>PREFERRED CARE PARTNERS</li>
-        <li>RAILROAD MEDICARE</li>
-        <li>SIMPLY HEALTHCARE PLANS</li>
-        <li>SOLIS HEALTH PLANS</li>
-        <li>TRICARE</li>
-        <li>UNITED HEALTHCARE</li>
-        <li>WELLCARE</li>
-      </ul>
+      <div class="insurance-toolbar">
+        <label class="visually-hidden" for="insurance-search">Search insurance providers</label>
+        <input
+          id="insurance-search"
+          class="insurance-search"
+          type="search"
+          placeholder="Search insurance providers"
+        />
+      </div>
+      <div class="insurance-grid">
+        <article class="insurance-card" data-name="Aetna">
+          <div class="insurance-logo">
+            <img src="assets/insurance/aetna.png" alt="" />
+          </div>
+          <p>Aetna</p>
+        </article>
+        <article class="insurance-card" data-name="AvMed">
+          <div class="insurance-logo">
+            <img src="assets/insurance/avmed.png" alt="" />
+          </div>
+          <p>AvMed</p>
+        </article>
+        <article class="insurance-card" data-name="CarePlus">
+          <div class="insurance-logo">
+            <img src="assets/insurance/careplus.png" alt="" />
+          </div>
+          <p>CarePlus</p>
+        </article>
+        <article class="insurance-card" data-name="Cigna">
+          <div class="insurance-logo">
+            <img src="assets/insurance/cigna.jpg" alt="" />
+          </div>
+          <p>Cigna</p>
+        </article>
+        <article class="insurance-card" data-name="Coventry">
+          <div class="insurance-logo">
+            <img src="assets/insurance/coventry.png" alt="" />
+          </div>
+          <p>Coventry</p>
+        </article>
+        <article class="insurance-card" data-name="HealthSun">
+          <div class="insurance-logo">
+            <img src="assets/insurance/healthsun.jpg" alt="" />
+          </div>
+          <p>HealthSun</p>
+        </article>
+        <article class="insurance-card" data-name="Humana">
+          <div class="insurance-logo">
+            <img src="assets/insurance/humana.jpg" alt="" />
+          </div>
+          <p>Humana</p>
+        </article>
+        <article class="insurance-card" data-name="Medica">
+          <div class="insurance-logo">
+            <img src="assets/insurance/medica.png" alt="" />
+          </div>
+          <p>Medica</p>
+        </article>
+        <article class="insurance-card" data-name="Medicare">
+          <div class="insurance-logo">
+            <img src="assets/insurance/medicare.jpg" alt="" />
+          </div>
+          <p>Medicare</p>
+        </article>
+        <article class="insurance-card" data-name="Molina">
+          <div class="insurance-logo">
+            <img src="assets/insurance/molina.webp" alt="" />
+          </div>
+          <p>Molina</p>
+        </article>
+        <article class="insurance-card" data-name="Neighborhood">
+          <div class="insurance-logo"><span class="insurance-fallback">Neighborhood</span></div>
+          <p>Neighborhood</p>
+        </article>
+        <article class="insurance-card" data-name="Preferred Care Partners">
+          <div class="insurance-logo">
+            <img src="assets/insurance/preferred-care.png" alt="" />
+          </div>
+          <p>Preferred Care Partners</p>
+        </article>
+        <article class="insurance-card" data-name="Railroad Medicare">
+          <div class="insurance-logo">
+            <img src="assets/insurance/railroad-medicare.jpg" alt="" />
+          </div>
+          <p>Railroad Medicare</p>
+        </article>
+        <article class="insurance-card" data-name="Simply Healthcare Plans">
+          <div class="insurance-logo">
+            <img src="assets/insurance/simply-healthcare.jpg" alt="" />
+          </div>
+          <p>Simply Healthcare Plans</p>
+        </article>
+        <article class="insurance-card" data-name="Solis Health Plans">
+          <div class="insurance-logo">
+            <img src="assets/insurance/solis.jpg" alt="" />
+          </div>
+          <p>Solis Health Plans</p>
+        </article>
+        <article class="insurance-card" data-name="TRICARE">
+          <div class="insurance-logo">
+            <img src="assets/insurance/tricare.png" alt="" />
+          </div>
+          <p>TRICARE</p>
+        </article>
+        <article class="insurance-card" data-name="United Healthcare">
+          <div class="insurance-logo">
+            <img src="assets/insurance/united-healthcare.jpg" alt="" />
+          </div>
+          <p>United Healthcare</p>
+        </article>
+        <article class="insurance-card" data-name="Wellcare">
+          <div class="insurance-logo">
+            <img src="assets/insurance/wellcare.jpg" alt="" />
+          </div>
+          <p>Wellcare</p>
+        </article>
+      </div>
+      <p id="insurance-empty" class="insurance-empty">
+        No matching insurance providers.
+      </p>
       <p>
         If you believe you may be eligible for an appointment, feel free to
         contact us and our team will help you verify your policy.
@@ -106,6 +207,6 @@
     />
   </div>
 </footer>
-
+    <script src="js/insurance-search.js?v=2"></script>
   </body>
 </html>

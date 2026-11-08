@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Interventional Radiology</title>
-    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <link rel="stylesheet" href="css/styles.css?v=22" />
   </head>
   <body>
     <header class="site-header">
@@ -19,6 +19,7 @@
             <a href="staff.html">Staff</a>
             <a href="physicians.html">Physicians</a>
             <a href="facility.html">Facility</a>
+            <a href="technology.html">Technology</a>
             <a href="insurance-providers.html">Insurance Providers</a>
           </div>
         </div>
@@ -38,6 +39,42 @@
     </header>
     <main class="page">
       <h1>Interventional Radiology &amp; Pain Management</h1>
+      <div class="ir-split">
+      <div class="photo-carousel" data-carousel data-index="0">
+        <div class="photo-carousel-stage">
+          <button
+            class="photo-carousel-nav photo-carousel-prev"
+            type="button"
+            data-carousel-prev
+            aria-label="Previous photo"
+          >
+            ‹
+          </button>
+          <div class="photo-carousel-viewport">
+            <figure class="photo-carousel-slide is-active">
+              <button class="photo-carousel-open" type="button">
+                <img src="assets/surgery-room.png" alt="Surgery room." />
+              </button>
+              <figcaption>Surgery room.</figcaption>
+            </figure>
+            <figure class="photo-carousel-slide" hidden>
+              <button class="photo-carousel-open" type="button">
+                <img src="assets/recovery-room.png" alt="Recovery room." />
+              </button>
+              <figcaption>Recovery room.</figcaption>
+            </figure>
+          </div>
+          <button
+            class="photo-carousel-nav photo-carousel-next"
+            type="button"
+            data-carousel-next
+            aria-label="Next photo"
+          >
+            ›
+          </button>
+        </div>
+      </div>
+      <div class="ir-copy">
       <h2>What is it?</h2>
       <p>
         We specialize in Peripheral Artery Disease (PAD) and our physicians have
@@ -66,12 +103,14 @@
         procedures we provide:
       </p>
       <ul>
-        <li>PAD &amp; Pain Management</li>
         <li>Abdominal Angiograms</li>
         <li>Biopsies</li>
-        <li>Endovenous Ablation</li>
         <li>Catheter Placements</li>
+        <li>Endovenous Ablation</li>
+        <li>PAD &amp; Pain Management</li>
       </ul>
+      </div>
+      </div>
     </main>
     <footer class="site-footer">
   <div class="footer-columns">
@@ -111,6 +150,26 @@
     />
   </div>
 </footer>
-
+    <div
+      class="photo-lightbox"
+      data-lightbox
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Photo viewer"
+    >
+      <div class="photo-lightbox-inner">
+        <button
+          class="photo-lightbox-close"
+          type="button"
+          data-lightbox-close
+          aria-label="Close photo"
+        >
+          ×
+        </button>
+        <img alt="" />
+        <p class="photo-lightbox-caption" data-lightbox-caption></p>
+      </div>
+    </div>
+    <script src="js/photo-carousel.js"></script>
   </body>
 </html>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PET/CT</title>
-    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <link rel="stylesheet" href="css/styles.css?v=22" />
   </head>
   <body>
     <header class="site-header">
@@ -19,6 +19,7 @@
             <a href="staff.html">Staff</a>
             <a href="physicians.html">Physicians</a>
             <a href="facility.html">Facility</a>
+            <a href="technology.html">Technology</a>
             <a href="insurance-providers.html">Insurance Providers</a>
           </div>
         </div>
@@ -38,6 +39,20 @@
     </header>
     <main class="page">
       <h1>PET/CT</h1>
+      <div class="ir-split">
+      <div class="photo-carousel" data-carousel data-index="0">
+        <div class="photo-carousel-stage">
+          <div class="photo-carousel-viewport">
+            <figure class="photo-carousel-slide is-active">
+              <button class="photo-carousel-open" type="button">
+                <img src="assets/pet-ct.png" alt="PET/CT" />
+              </button>
+              <figcaption>PET/CT</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <div class="ir-copy">
       <h2>PET Scans</h2>
       <p>
         Positron Emission Tomography (PET) is a medical imaging technology that
@@ -124,6 +139,8 @@
         to schedule a follow up so you can be fully informed on your health
         results.
       </p>
+      </div>
+      </div>
     </main>
     <footer class="site-footer">
   <div class="footer-columns">
@@ -163,6 +180,26 @@
     />
   </div>
 </footer>
-
+    <div
+      class="photo-lightbox"
+      data-lightbox
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Photo viewer"
+    >
+      <div class="photo-lightbox-inner">
+        <button
+          class="photo-lightbox-close"
+          type="button"
+          data-lightbox-close
+          aria-label="Close photo"
+        >
+          ×
+        </button>
+        <img alt="" />
+        <p class="photo-lightbox-caption" data-lightbox-caption></p>
+      </div>
+    </div>
+    <script src="js/photo-carousel.js"></script>
   </body>
 </html>
