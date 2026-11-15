@@ -35,6 +35,7 @@
     "Nuclear Medicine": "Medicina nuclear",
     "Ultrasound/Echo": "Ultrasonido/Eco",
     Contact: "Contacto",
+    Pages: "Páginas",
     Language: "Idioma",
     Primary: "Principal",
     "Gables Radiology Associates P.A. in Doral":
@@ -257,6 +258,7 @@
     "Nuclear Medicine": "Medsin nikleyè",
     "Ultrasound/Echo": "Itrason/Eko",
     Contact: "Kontak",
+    Pages: "Paj",
     Language: "Lang",
     Primary: "Prensipal",
     "Gables Radiology Associates P.A. in Doral":
@@ -577,7 +579,7 @@
     }
     walk(document.body, lang);
 
-    var label = document.querySelector(".lang-toggle span");
+    var label = document.querySelector(".lang-toggle-main > span");
     if (label) {
       label.textContent = NAMES[lang];
     }
