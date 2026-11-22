@@ -12,6 +12,7 @@
     RECT: 1,
     LINE: 1,
     POLYLINE: 1,
+    IFRAME: 1,
   };
 
   function norm(value) {
@@ -35,6 +36,13 @@
     "Nuclear Medicine": "Medicina nuclear",
     "Ultrasound/Echo": "Ultrasonido/Eco",
     Contact: "Contacto",
+    "Book an appointment": "Reserve una cita",
+    "Contact details": "Datos de contacto",
+    "Book your appointment now": "Reserve su cita ahora",
+    "See full profile on U.S. News": "Ver perfil completo en U.S. News",
+    "Jump to section": "Ir a la sección",
+    "Back to top": "Volver arriba",
+    "9 AM to 5 PM": "9 AM a 5 PM",
     Pages: "Páginas",
     Language: "Idioma",
     Primary: "Principal",
@@ -63,6 +71,7 @@
     "Gables PET Imaging Center - Cardiac services":
       "Gables PET Imaging Center - Servicios cardíacos",
     "Opens in a new tab": "Se abre en una pestaña nueva",
+    "Open in Google Maps": "Abrir en Google Maps",
     Fax: "Fax",
     "ACR Diagnostic Imaging Center of Excellence":
       "Centro de Excelencia en Imagen Diagnóstica del ACR",
@@ -258,6 +267,13 @@
     "Nuclear Medicine": "Medsin nikleyè",
     "Ultrasound/Echo": "Itrason/Eko",
     Contact: "Kontak",
+    "Book an appointment": "Pran yon randevou",
+    "Contact details": "Detay kontak",
+    "Book your appointment now": "Pran randevou ou kounye a",
+    "See full profile on U.S. News": "Gade pwofil konplè sou U.S. News",
+    "Jump to section": "Ale nan seksyon",
+    "Back to top": "Tounen anwo",
+    "9 AM to 5 PM": "9 AM rive 5 PM",
     Pages: "Paj",
     Language: "Lang",
     Primary: "Prensipal",
@@ -286,6 +302,7 @@
     "Gables PET Imaging Center - Cardiac services":
       "Gables PET Imaging Center - Sèvis kadyak",
     "Opens in a new tab": "Ouvri nan yon nouvo onglet",
+    "Open in Google Maps": "Ouvri nan Google Maps",
     Fax: "Faks",
     "ACR Diagnostic Imaging Center of Excellence":
       "Sant Ekselans Imaj Dyagnostik ACR",
@@ -494,7 +511,9 @@
     var original = el.getAttribute("data-i18n-orig");
     var next = translateValue(lang, norm(original));
     if (lang === "en") {
-      el.innerHTML = original;
+      if (el.innerHTML !== original) {
+        el.innerHTML = original;
+      }
       return;
     }
     if (next !== norm(original)) {
