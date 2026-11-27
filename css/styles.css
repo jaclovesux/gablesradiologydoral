@@ -224,6 +224,10 @@ a.cta:active {
   .page:has(.jump-box) > :not(h1):not(.jump-box) {
     grid-column: 2;
   }
+
+  .physicians-layout:has(.jump-box) {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
 }
 
 .jump-box h2 {
@@ -587,46 +591,51 @@ main {
   max-width: none;
 }
 
-.physicians-layout,
+.physicians-layout {
+  --page-pad: 5vw;
+}
+
 .wide-layout,
 .insurance-layout {
   --page-pad: max(10vw, calc((100vw - 1360px) / 2));
 }
 
 .physician-card {
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  align-items: stretch;
-  gap: 0;
-  padding: 0;
-  overflow: hidden;
+  display: block;
   margin-top: 24px;
+  scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
 .physician-card:first-of-type {
   margin-top: 8px;
 }
 
+.physician-card::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
 .physician-photo {
+  float: left;
   display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 280px;
-  object-fit: cover;
-  object-position: center top;
+  width: auto;
+  max-width: min(240px, 42%, 100%);
+  height: auto;
+  margin: 0 28px 12px 0;
+  border-radius: 8px;
   background: #f3f3f3;
 }
 
 .physician-copy {
-  display: flex;
-  flex-direction: column;
-  padding: 24px 28px 28px;
   min-width: 0;
 }
 
 .physician-copy .cta {
+  display: inline-flex;
+  clear: both;
+  float: right;
   margin-top: 20px;
-  align-self: flex-end;
 }
 
 .physician-copy h2 {
@@ -753,13 +762,10 @@ main {
     padding-right: 24px;
   }
 
-  .physician-card {
-    grid-template-columns: 1fr;
-  }
-
   .physician-photo {
-    min-height: 220px;
-    max-height: 280px;
+    float: none;
+    max-width: 240px;
+    margin: 0 0 16px;
   }
 
   .insurance-toolbar {
@@ -848,7 +854,7 @@ main {
 }
 
 .card.physician-card {
-  padding: 0;
+  padding: 24px 28px 28px;
   overflow: hidden;
 }
 

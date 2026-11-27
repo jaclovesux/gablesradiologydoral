@@ -41,6 +41,13 @@
     "Book your appointment now": "Reserve su cita ahora",
     "See full profile on U.S. News": "Ver perfil completo en U.S. News",
     "Jump to section": "Ir a la sección",
+    "Jump to Physician": "Ir al médico",
+    "Diagnostic & Interventional Radiology Specialist":
+      "Especialista en radiología diagnóstica e intervencionista",
+    "Fellowship-trained, 2011-2012 MedStar Georgetown University Hospital (Washington, DC)":
+      "Formación en fellowship, 2011-2012, MedStar Georgetown University Hospital (Washington, DC)",
+    "Expertise in peripheral arterial disease, dialysis access, central venous reconstruction, men's health, prostate artery embolization, varicocele, urinary & biliary diversion, interventional oncology and genicular artery embolization.":
+      "Experiencia en enfermedad arterial periférica, acceso para diálisis, reconstrucción venosa central, salud masculina, embolización de arteria prostática, varicocele, derivación urinaria y biliar, oncología intervencionista y embolización de arteria genicular.",
     "Back to top": "Volver arriba",
     "9 AM to 5 PM": "9 AM a 5 PM",
     Pages: "Páginas",
@@ -106,7 +113,7 @@
     "Consult rooms": "Consultorios",
     "Consult room 1": "Consultorio 1",
     "Consult room 2": "Consultorio 2",
-    "Consult room 3": "Consultorio 3",
+    "Scan waiting room": "Sala de espera de escáner",
     "Treatment rooms": "Salas de tratamiento",
     "CT reading room": "Sala de lectura de CT",
     "PET/CT room": "Sala de PET/CT",
@@ -124,6 +131,7 @@
     "Previous photo": "Foto anterior",
     "Next photo": "Foto siguiente",
     Equipment: "Equipos",
+    "To be added.": "Por añadir.",
     "The OEC 9900 Elite is designed to deliver superb clinical images during both simple and challenging imaging cases, with fast and easy positioning.":
       "El OEC 9900 Elite está diseñado para ofrecer imágenes clínicas excelentes en casos sencillos y complejos, con un posicionamiento rápido y fácil.",
     "Imaging profiles optimize your captures to compensate for bone and tissue. With the exclusive SmartView pivot joint, you can capture true lateral views regardless of the imaging angle, minimizing the need for repeated exposures. Features like articulating hi def monitors, SmartMetal distortion control, and patented DRM technology mean any OEC 9900 Elite you choose will provide superb images.":
@@ -272,6 +280,13 @@
     "Book your appointment now": "Pran randevou ou kounye a",
     "See full profile on U.S. News": "Gade pwofil konplè sou U.S. News",
     "Jump to section": "Ale nan seksyon",
+    "Jump to Physician": "Ale nan doktè",
+    "Diagnostic & Interventional Radiology Specialist":
+      "Espesyalis radyoloji dyagnostik ak entèvansyonèl",
+    "Fellowship-trained, 2011-2012 MedStar Georgetown University Hospital (Washington, DC)":
+      "Fòmasyon fellowship, 2011-2012, MedStar Georgetown University Hospital (Washington, DC)",
+    "Expertise in peripheral arterial disease, dialysis access, central venous reconstruction, men's health, prostate artery embolization, varicocele, urinary & biliary diversion, interventional oncology and genicular artery embolization.":
+      "Ekspètiz nan maladi atè periferal, aksè dyaliz, rekonstrisyon venn santral, sante gason, embolizasyon atè pwostat, varikosèl, diversion urinè ak bilyè, onkoloji entèvansyonèl, ak embolizasyon atè jenikilè.",
     "Back to top": "Tounen anwo",
     "9 AM to 5 PM": "9 AM rive 5 PM",
     Pages: "Paj",
@@ -337,7 +352,7 @@
     "Consult rooms": "Chanm konsiltasyon",
     "Consult room 1": "Chanm konsiltasyon 1",
     "Consult room 2": "Chanm konsiltasyon 2",
-    "Consult room 3": "Chanm konsiltasyon 3",
+    "Scan waiting room": "Sal datant eskàn",
     "Treatment rooms": "Chanm trete",
     "CT reading room": "Chanm lekti CT",
     "PET/CT room": "Chanm PET/CT",
@@ -355,6 +370,7 @@
     "Previous photo": "Foto anvan",
     "Next photo": "Pwochen foto",
     Equipment: "Ekipman",
+    "To be added.": "Pou ajoute.",
     "The OEC 9900 Elite is designed to deliver superb clinical images during both simple and challenging imaging cases, with fast and easy positioning.":
       "OEC 9900 Elite fèt pou bay imaj klinik ekselan nan ka senp ak ka difisil, ak yon pozisyon rapid epi fasil.",
     "Imaging profiles optimize your captures to compensate for bone and tissue. With the exclusive SmartView pivot joint, you can capture true lateral views regardless of the imaging angle, minimizing the need for repeated exposures. Features like articulating hi def monitors, SmartMetal distortion control, and patented DRM technology mean any OEC 9900 Elite you choose will provide superb images.":

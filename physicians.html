@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Physicians</title>
     <link rel="preload" href="fonts/DejaVuSans.ttf" as="font" type="font/ttf" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=101" />
+    <link rel="stylesheet" href="css/styles.css?v=105" />
   </head>
   <body class="has-gradient">
     <header class="site-header">
@@ -92,14 +92,23 @@
     </header>
     <main class="page physicians-layout">
       <h1>Physicians</h1>
+      <nav class="jump-box" aria-label="Jump to Physician">
+        <h2>Jump to Physician</h2>
+        <ul>
+          <li><a href="#aldo-gonzalez-beicos">Dr. Gonzalez-Beicos</a></li>
+          <li><a href="#kambiz-hassanzadeh">Dr. Hassanzadeh</a></li>
+          <li><a href="#gabriel-werder">Dr. Werder</a></li>
+        </ul>
+      </nav>
 
-      <section class="card physician-card">
-        <img
-          class="physician-photo"
-          src="assets/aldo-gonzalez-beicos.jpg"
-          alt="Dr. Aldo Gonzalez-Beicos, MD"
-        />
+      <div class="physician-list">
+      <section class="card physician-card" id="aldo-gonzalez-beicos">
         <div class="physician-copy">
+          <img
+            class="physician-photo"
+            src="assets/aldo-gonzalez-beicos.jpg?v=4"
+            alt="Dr. Aldo Gonzalez-Beicos, MD"
+          />
           <h2>Dr. Aldo Gonzalez-Beicos, MD</h2>
           <h3>Vascular &amp; Interventional Radiology Specialist</h3>
           <p>
@@ -136,13 +145,13 @@
         </div>
       </section>
 
-      <section class="card physician-card">
-        <img
-          class="physician-photo"
-          src="assets/kambiz-hassanzadeh.jpg"
-          alt="Dr. Kambiz Hassanzadeh, MD"
-        />
+      <section class="card physician-card" id="kambiz-hassanzadeh">
         <div class="physician-copy">
+          <img
+            class="physician-photo"
+            src="assets/kambiz-hassanzadeh.jpg?v=4"
+            alt="Dr. Kambiz Hassanzadeh, MD"
+          />
           <h2>Dr. Kambiz Hassanzadeh, MD</h2>
           <h3>Diagnostic Radiologist</h3>
           <p>
@@ -166,6 +175,33 @@
           </a>
         </div>
       </section>
+
+      <section class="card physician-card" id="gabriel-werder">
+        <div class="physician-copy">
+          <img
+            class="physician-photo"
+            src="assets/gabriel-werder.jpg"
+            alt="Dr. Gabriel M. Werder, MD"
+          />
+          <h2>Dr. Gabriel M. Werder, MD</h2>
+          <h3>Diagnostic &amp; Interventional Radiology Specialist</h3>
+          <p>
+            Fellowship-trained, 2011-2012 MedStar Georgetown University Hospital
+            (Washington, DC)
+          </p>
+          <p>
+            Expertise in peripheral arterial disease, dialysis access, central
+            venous reconstruction, men's health, prostate artery embolization,
+            varicocele, urinary &amp; biliary diversion, interventional oncology
+            and genicular artery embolization.
+          </p>
+          <a class="cta" href="https://health.usnews.com/doctors/gabriel-werder-618326" target="_blank" rel="noopener noreferrer">
+            See full profile on U.S. News
+            <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-9 9"/><path d="M11 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
+          </a>
+        </div>
+      </section>
+      </div>
     </main>
     <footer class="site-footer">
   <div class="footer-columns">
@@ -222,7 +258,7 @@ Fl, 33166</span>
 </footer>
 
     <a class="cta back-to-top" href="#top"><svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to top</a>
-    <script src="js/i18n.js?v=9"></script>
+    <script src="js/i18n.js?v=12"></script>
     <script src="js/lang-select.js?v=4"></script>
   </body>
 </html>
