@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/gablesraddoral.com
+    - /bin/cp -f *.html $DEPLOYPATH
+    - /bin/cp -R css js assets fonts $DEPLOYPATH
